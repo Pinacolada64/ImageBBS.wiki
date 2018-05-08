@@ -20,67 +20,45 @@ from a single 1581 drive, as Image creates new files, you will soon hit the 298 
 for 1581 drives. Keep that in mind as you copy these to their appropriate ”Image
 drives.
 
-1. Use `fcopy+` or your favorite copy program for copying files to their Image drives.
-I recommend using `COPY-ALL.64L` by Jim Butterfield for copying the two REL files.
+1. Use `fcopy+` or your favorite copy program for copying files to their Image drives. I recommend using `COPY-ALL.64L` by Jim Butterfield for copying the two REL files.
 2. Edit the `+/lo.on` by adding at the end of line 4074 `:ll%=40` (lower case LL)
-3.
- The file "+/modem'一is customized for use with the C64NET W工FI Modem at
-2400 baud on port 6407. Line 4006 includes as part ofthe initia宣ization string,
-’’s41=1a6407’’w血ch with the C64NET modem sets the standby listening port to answer
-On the first ring on port 6407. You may need to edit line 4006 to suit your modem
+3. The file `+/modem` is customized for use with the C64NET WIFI Modem at 2400 baud on port 6407. Line 4006 includes as part of the initialization string, `s41=1a6407` which with the C64NET modem sets the standby listening port to answer on the first ring on port 6407. You may need to edit line 4006 to suit your modem
 device.
-量血st租II租債o皿
-l.
- Type: 1oad’’boot 2.0”,X,1 (x= device # ofyour boot drive)
-2.
- When prompted to select between Configure a New Board or Convert From
-l.2/1.2a, enter l to Configure a new board.
-NOTE: Converting from l ,2/1.2a DOES NOT WORK.
-3.
- Part I二Sysop Infomation - Enter the infomation asked for.
-4.
- Part II: Device, Dhve Con丘guration
-CIook setting: - Optious l and 2 have been tested and work. Ifyou want Image to
-set the cIook from your CMD device, select 2 now. It will be di飾cult to change it
-later. Continue with se備ing you Device and I九ve settings for your ”Image
-Drives Assigrments’’
-5.
- Part III: BBS Information - Enter the customized information asked for
+
+## Installation
+l. Type `load"boot 2.0",x,1` (x=device # of our boot drive)
+2. When prompted to select between `Configure a New Board` or `Convert From l.2/1.2a`, enter `l` to configure a new board. **NOTE: Converting from l.2/1.2a DOES NOT WORK.**
+3. `Part I: Sysop Information`: Enter the information asked for.
+4. `Part II: Device, Drive Configuration`
+`Clock setting:` - Options l and 2 have been tested and work. If you want Image to set the clock from your CMD device, select 2 now. It will be difficult to change it
+later. Continue with setting your device and drive settings for your Image drive assignments.
+5. `Part III: BBS Information`: Enter the customized information asked for
 pertaining to YOUR BBS.
-6.
- At請s point, Image will create several鮒es needed for it’s own operation. When
-finished, Image wi11 selfboot to血e ca11 waiting screen. You will noti∞ the System Info
-CreateS 141 users. T血s is a glitch and can be fixed later after logging on in local mode.
-Co調節箪uratio皿
-l.
- At the System Idle screen, hit血e nunber l key to set血e time ifnot already set
-by the CMD boot device. Image will perfom automaintenan∞ and retum to也e Idle
-2.
- Press the f7 key to Iog on and select ’一I” to use血stant Logon mode.
-3.
- Enter your password
-4.
- Select your timezone (7=EST, 6=CST, 5≒MST, 4=PST)
-5.
- Enterthe nunber oflines per scrpen (SuggeSt 23)
-NOTE: Use血e f5, f7, and B keys to ralSe yOur time remaining o血erwise it’s likely you
-Will rm out oftime before you finish items 7 through whatever and have to start over
-after logging back in.
-6.
- At the main prompt, enter ED and at the User Edit prompt enter l (not your
-handle) then enter 23 and set your sysop pemlission flags as needed. (0’s for items 17 thru
-20 mean unlimited). Exit血e editor by hi怖ng RETURN and answer Yes to save changes.
-7.
- At血e main prompt, enter EP to Edit your Parameters.
+
+At this point, Image will create several files needed for its own operation. When finished, Image will self-boot to the call waiting screen. ~You will notice the System Info
+displays 141 users. This is a glitch and can be fixed later after logging on in local mode.~
+
+## Configuration
+l. At the System Idle screen, hit the `l` key to set the time if not already set by the CMD boot device. Image will perform AutoMaintenance and return to the System Idle screen.
+2. Press `f7` to log on, and select `I` to use Instant Logon mode.
+3. Enter your password.
+4. Select your timezone (7=EST, 6=CST, 5≒MST, 4=PST)
+5. Enter the number of lines per screen (Suggest 23)
+
+NOTE: Use the `f5` (move highlight left), `f7`, and `f8` keys to raise your time remaining, otherwise it’s likely you
+Will run out of time before you finish items 7 through whatever and have to start over after logging back in.
+
+6. At the main prompt, enter `ED` and at the `User Edit` prompt enter `l` (not your
+handle) then enter `23` and set your sysop permission flags as needed. (0’s for items 17 thru
+20 mean unlimited.) Exit the editor by hitting `Return` and answer `Yes` to save changes.
+7. At the main prompt, enter `EP` to Edit your Parameters.
 Select Parameters
-Set your Computer Type and any o血er Temlinal Parameters you want.
+Set your Computer Type and any other Terminal Parameters you want.
 Set Cursor Menu Mode On
-Hit RETURN to exit.
-8.
- At the main prompt, enter IM - You wi11 be taken to the Image BBS
-Configuration Editor
-9.
- Enter E for Access Groups and set up at least血e Group 9 Flags. Enter RETURN
+Hit `Return` to exit.
+
+8. At the main prompt, enter `IM` - You will be taken to the Image BBS Configuration Editor.
+9. Enter E for Access Groups and set up at least血e Group 9 Flags. Enter RETURN
 to exjt, SaVing changes. You w融be retuned to the Co皿figuration Editor.
 10.
  Enter I forMsc. Features - Atminimun, yOu will need to setthe TimeZone and
