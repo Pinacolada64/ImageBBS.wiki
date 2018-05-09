@@ -16,8 +16,8 @@
 16. 
 17. `d3$`
 18. `pp$`
-19. `z$` Date/time
-20.
+19. `z$` Date/time of last logoff
+20. `p1%,p2%,p3%` Prime time configuration
 21.
 22.
 23.
