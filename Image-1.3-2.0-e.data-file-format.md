@@ -1,3 +1,7 @@
+Using non-sequential numbering, indent the list by 4 spaces to preserve numbering gaps. Once all fields are accounted for, switch to the format I have saved locally:
+
+12. `ur` Next available account
+
     1.  ca
     12. ur Next available account
     17. d3$
@@ -13,7 +17,7 @@
     42.     poke 17136,a
     43.     Password mask character
     44.     Version date (March 16, 1995)
-    45. Time zone (EST0700)
+    45.     Time zone (EST0700)
     46.     Main prompt
     47. bn$ BBS name
     48. c1$ Enter chat mode message
