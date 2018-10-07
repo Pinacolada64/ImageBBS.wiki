@@ -27,13 +27,13 @@ device.
 
 ## Installation
 1. Type `load"boot 2.0",x,1` (x=device # of our boot drive)
-2. When prompted to select between `Configure a New Board` or `Convert From l.2/1.2a`, enter `l` to configure a new board. **NOTE:** Converting from l.2/1.2a _does not work_.
+2. When prompted to select between `Configure a New Board` or `Convert From l.2/1.2a`, enter `l` to configure a new board.
 3. `Part I: Sysop Information`: Enter the information asked for.
 4. `Part II: Device, Drive Configuration`
 `Clock setting:` - Options l and 2 have been tested and work. If you want Image to set the clock from your CMD device, select 2 now. It will be difficult to change it later. Continue with setting your device and drive settings for your Image drive assignments.
 5. `Part III: BBS Information`: Enter the customized information asked for pertaining to YOUR BBS.
 
-At this point, Image will create several files needed for its own operation. When finished, Image will self-boot to the call waiting screen. ~You will notice the System Info displays 141 users. This is a glitch and can be fixed later after logging on in local mode.~
+At this point, Image will create several files needed for its own operation. When finished, Image will self-boot to the call waiting screen.
 
 ## Configuration
 1. At the System Idle screen, hit the `l` key to set the time if not already set by the CMD boot device. Image will perform AutoMaintenance and return to the System Idle screen.
@@ -54,10 +54,9 @@ Hit `Return` to exit.
 8. At the main prompt, enter `IM` - You will be taken to the Image BBS Configuration Editor.
 9. Enter E for Access Groups and set up at least the Group 9 Flags. Type `Return` to exit, saving changes. You will be returned to the Configuration Editor.
 10. Enter `I` for Misc. Features. At minimum, you will need to set the time zone and the System ID. When finished, enter `M` to return to the main menu, then `N` to quit.
-11. ~At the main prompt, enter `R` and run `+.alpha宜nd` from Device,Drive 5. Do `Load`, `Clear`, `Make`, `Save`, `Quit` in that order. This is to fix the index file for l user instead of 141.~
-12. ~Use f7~ Type `O` to log off. Answer `Yes` to the option to Update User File. When you are back to the Idle screen, shut down and reboot Image.
-13. After rebooting, log back on in local mode. If the board asks you for your time zone and lines per screen again, enter them but when you get ready to log off; use the O command and answer `Yes` to the option to Update User File.
-14. Enter `IM` to go to the Configuration Editor and finish configuring your board.
+11. Type `O` to log off. Answer `Yes` to the option to Update User File. When you are back to the Idle screen, shut down and reboot Image.
+12. After rebooting, log back on in local mode. If the board asks you for your time zone and lines per screen again, enter them but when you get ready to log off; use the O command and answer `Yes` to the option to Update User File.
+13. Enter `IM` to go to the Configuration Editor and finish configuring your board.
 
 From here, you're on your own. Explore and become familiar with the new features. Much has changed since Image l.2 and the best way to learn is to experiment. You’ll probably be confused and make mistakes along the way but the learning experience is necessary for a system that has no operating instructions.
 
